@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<!-- Declara el tipo de documento. Indica al navegador que usará HTML5 -->
+<html lang="es">
+<!-- Elemento principal del documento HTML.
+lang="es" indica que el contenido está en "español" -->
+
+<head> <!-- Sección de configuración del documento -->
+    <meta charset="UTF-8">
+    <!-- Define la codificación de caracteres. 
+    UTF-8 permite usar correctamente tildes, ñ, simbolos,etc -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Hace que el sitio sea responsive.
+    Permite que el diseño se adapte correctamente a celulares y tablets -->
+    <title>Practicando HTML - img y video</title>
+    <!-- Título que aparece en el navegador -->
+    <meta name="author" content="Tomás Mariqueo">
+    <!-- Indica quién creó el sitio web -->
+
+    <link rel="stylesheet" href="static/css/style.css">
+    <!-- Conexión con hoja CSS de estilos -->
+</head>
+
+<body>
+    <header> <!-- Encabezado del documento -->
+        <h1>Sitio multimedia personal</h1>    
+    </header>
+    <hr> <!-- Crea una linea de división -->
+    <main>
+        <h2>Mis datos:</h2>
+        <p>Nombre: Tomás Mariqueo<br> <!-- br es un salto de linea-->
+            Curso: 3°C
+        </p>
+        <hr>
+        <h2>Galería multimedia</h2>
+        <p>Imágen de ejemplo</p>
+        <img src="static/images/imagen1.png" alt="primera imagen" width="300x300">
+        <img src="static/images/imagen2.png" alt="segunda imagen" width="300x300">
+        <img src="static/images/imagen3.png" alt="tercera imagen" width="300x300">
+        <hr>
+        <h2>Videos</h2>
+        <video width="600" controls>
+            <source src="static/videos/video1.mp4" type="video/mp4">
+        </video>
+        <video width="600" controls>
+            <source src="static/videos/That heavy's a spy! - Yes!.mp4" type="video/mp4">
+        </video>
+    </main>
+    <footer>
+        <p style="text-align:center;">Todos los derechos reservados
+            -<a href="https://wiki.teamfortress.com/wiki/Heavy/es">Más información</a> <!-- etiqueta <a> para vinculos-->
+        </p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+/*Esto es un comentario*/
+
+header {
+    text-align:center; /* Centrar texto */
+    background-color:bisque; /* Este es un color de fondo*/
+}
+header:hover{
+    background-color: aqua;
+}
+main{
+    background-color:bisque;
+}
+main:hover{
+    background-color: aqua;
+}
+footer{
+    background-color:bisque;
+}
+footer:hover{
+    background-color: aqua;
+}
+h1 {
+    color:orange; /* Cambia el color de la letra*/
+}
+h2 {
+    color:red;
+}
+P{
+    color:green;
+}
