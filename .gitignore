@@ -1,0 +1,3 @@
+#Ignorar las siguentes carpetas
+.git/
+.vscode/

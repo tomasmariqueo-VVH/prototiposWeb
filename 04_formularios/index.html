@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios HTML</title>
+</head>
+<body>
+    <header>
+        <h1>Formularios HTML - Ejemplos</h1>
+        <hr>
+    </header>
+    <main>
+        <h2>Formulario de registro</h2>
+        <p>Completa los siguentes datos:</p>
+        <form> <!-- Etiqueta para crear formularios -->
+            <label>Nombre:</label> <!-- Etiqueta que describe al campo -->
+            <input type="text" name="nombre" placeholder="Ejemplo: Tomás Mariqueo"> <!-- Poner cuadro de texto -->
+            <br><br>
+            <label>Correo electronico:</label>
+            <input type="text" name="correo" placeholder="Ejemplo: tomasmariqueo@liceovvh.cl">
+            <br><br>
+            <label>Contraseña:</label>
+            <input type="password" name="password"> <!-- Formato de contraseña -->
+            <br><br>
+            <label>Edad:</label>
+            <input type="number" name="edad"> <!-- Admite solo números -->
+            <br><br>
+            <label>Fecha de Nacimiento:</label>
+            <input type="date" name="fecha">
+            <br><br>
+            <label>Géneros:</label><br>
+            <input type="radio" name="genero" value="masculino">Masculino <!-- Elemento de selección unica -->
+            <input type="radio" name="genero" value="femenino">Femenino
+            <input type="radio" name="genero" value="otros">Otros
+            <br><br>
+            <label>Intereses:</label><br>
+            <input type="checkbox" name="intereses" value="musica">Música<br> <!-- Elemento de selección multiple -->
+            <input type="checkbox" name="intereses" value="deporte">Deporte<br>
+            <input type="checkbox" name="intereses" value="peliculas">Peliculas<br>
+            <br><br>
+            <label>Ciudad:</label>
+            <select name="ciudad"> <!-- lista desplegable de opciones -->
+                <option>Santiago</option>
+                <option>Arica</option>
+                <option>La granja</option>
+                <option>Valparaíso</option>
+            </select>
+            <br><br>
+            <label>Comentarios</label><br>
+            <textarea name="comentarios" rows="4" cols="30"></textarea> <!-- Elemento de texto largo con filas y columnas -->
+            <br><br>
+            <label>Subir archivo:</label>
+            <input type="file" name="archivo"> <!-- Seleccionar archivo local -->
+            <br><br>
+            <label>Color favorito:</label><br>
+            <input type="color" name="color"> <!-- Seleccionar un color -->
+            <br><br>
+            <label>Nivel de satisfacción:</label>
+            <input type="range" name="satisfaccion" min="1" max="7">
+            <br><br>
+            <input type="submit" value="Enviar"> <!-- Enviar Formilario-->
+            <input type="reset" value="Limpiar"> <!-- Borrar formulario-->
+        </form>
+        <!-- Creación de tabla con datos -->
+        <h2>Tabla de usuarios</h2>
+        <table border="1"> <!-- Crear tabla con borde en 1 -->
+            <tr> <!-- Fila de la tabla -->
+                <th>Nombre</th> <!-- Emcabezado de tabla-->
+                <th>Correo</th>
+                <th>Edad</th>
+            </tr>
+            <tr>
+                <td>Catalina</td> <!-- Datos de la tabla -->
+                <td>catalina@liceovvh.cl</td>
+                <td>16</td>
+            </tr>
+            <tr>
+                <td>Fernando</td>
+                <td>fernando@liceovvh.cl</td>
+                <td>16</td>
+            </tr>
+        </table>
+    </main>
+
+</body>
+</html>
